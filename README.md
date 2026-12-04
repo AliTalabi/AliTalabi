@@ -1,4 +1,4 @@
-# Hi, I`m Ali Talabi👋
+# This is Ali Talabi👋
 
 
 <h3 align="center">
